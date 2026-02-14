@@ -4,8 +4,5 @@
   "description": "Claude Code plugin with Stop and SubagentStop hooks that track edited files and run jest tests",
   "scripts": {
     "test": "jest"
-  },
-  "devDependencies": {
-    "jest": "^29.7.0"
   }
 }
