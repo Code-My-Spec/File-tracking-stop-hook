@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/run-tests-on-edited-files.sh",
+            "timeout": 120,
+            "statusMessage": "Running jest tests on edited files..."
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/run-tests-on-edited-files.sh",
+            "timeout": 120,
+            "statusMessage": "Running jest tests on files edited by subagent..."
+          }
+        ]
+      }
+    ]
+  }
+}

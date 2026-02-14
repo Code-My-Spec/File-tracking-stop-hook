@@ -1,0 +1,11 @@
+{
+  "name": "file-tracking-stop-hook",
+  "version": "1.0.0",
+  "description": "Claude Code plugin with Stop and SubagentStop hooks that track edited files and run jest tests",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
